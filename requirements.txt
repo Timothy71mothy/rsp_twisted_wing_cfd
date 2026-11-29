@@ -1,0 +1,8 @@
+numpy
+scipy
+numba
+trimesh
+shapely
+matplotlib
+Pillow
+vtk
