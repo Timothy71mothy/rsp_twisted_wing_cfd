@@ -1,0 +1,32 @@
+{
+  "twist": {
+    "outside_m2": 0.0,
+    "shade_distance_m": 1.4185859586799199,
+    "tree_ellipsoid_min": 1.3510162265320245,
+    "watertight": true
+  },
+  "high_twist": {
+    "outside_m2": 0.0,
+    "shade_distance_m": 1.4236747222085864,
+    "tree_ellipsoid_min": 1.4156960767286761,
+    "watertight": true
+  },
+  "curl_twist": {
+    "outside_m2": 0.0,
+    "shade_distance_m": 1.4121924076097159,
+    "tree_ellipsoid_min": 1.3045509934664625,
+    "watertight": true
+  },
+  "open_twist": {
+    "outside_m2": 0.0,
+    "shade_distance_m": 1.4257484364693696,
+    "tree_ellipsoid_min": 1.3293007185781769,
+    "watertight": true
+  },
+  "reverse_twist": {
+    "outside_m2": 0.0,
+    "shade_distance_m": 1.4173583015536266,
+    "tree_ellipsoid_min": 1.7881720416701117,
+    "watertight": true
+  }
+}
